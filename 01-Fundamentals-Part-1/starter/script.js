@@ -1,4 +1,4 @@
-let js = "amazing";
+/*let js = "amazing";
 
 // if (js === "amazing") alert("JavaScript is Fun!");
 
@@ -40,4 +40,33 @@ let myCurrentJob = "Coder";
 
 //let pi = 3.14; works not pretty good instead
 
-let PI = 3.14;
+let PI = 3.14;*/
+
+//Data Types
+
+let javaScriptIsFun = true;
+console.log(javaScriptIsFun);
+
+console.log(typeof true);
+console.log(typeof javaScriptIsFun); //boolean
+console.log(typeof 23);
+console.log(typeof "pramod");
+
+//reassign value
+
+javaScriptIsFun = "Yes";
+console.log(typeof javaScriptIsFun); //now string
+
+//Dynamic type
+
+let year;
+console.log(year);
+console.log(typeof year); //undefined
+
+year = 1993;
+console.log(year);
+console.log(typeof year); //number
+
+year = "1993";
+console.log(year);
+console.log(typeof year); //string
