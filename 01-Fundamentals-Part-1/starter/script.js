@@ -85,6 +85,42 @@ const birthYear = 1991;
 //const job;
 //Uncaught SyntaxError: Missing initializer in const declaration (at script.js:85:7)
 
-var job = "programmer";
-job = "teacher"; //works however should avoid using
-console.log(job);
+// var job = "programmer";
+// job = "teacher"; //works however should avoid using
+// console.log(job);
+
+//Operator in JavaScrip + - * / etc
+
+//Arithmatics operators
+
+//const agePramod = 2030 - 1993;
+//const ageSandhya = 2030 - 1997;
+
+const currentYear = 2030;
+const agePramod = currentYear - 1993;
+const ageSandhya = currentYear - 1997;
+console.log(agePramod, ageSandhya);
+
+console.log(agePramod * 2, agePramod / 2);
+
+const firstName = "Pramod";
+const lastName = "Ghimire";
+console.log(firstName + " " + lastName); //concatenation
+console.log(`${firstName} ${lastName}`); //Template literals
+
+//Assignment operator =
+let x = 10 + 5; //15
+x += 10; //15 + 10 = 25
+x *= 4; //25 * 4 =100
+x++; //increase value of x by 1
+x--;
+
+console.log(x);
+
+//Comparision operator > < >= <= produces boolean value either true or false.
+
+console.log(agePramod > ageSandhya); //true
+console.log(agePramod < ageSandhya); //false
+
+console.log(agePramod >= 37); //true
+console.log(agePramod > 37); //false
