@@ -44,7 +44,7 @@ let PI = 3.14;*/
 
 //Data Types
 
-let javaScriptIsFun = true;
+/*let javaScriptIsFun = true;
 console.log(javaScriptIsFun);
 
 console.log(typeof true);
@@ -70,3 +70,21 @@ console.log(typeof year); //number
 year = "1993";
 console.log(year);
 console.log(typeof year); //string
+console.log(typeof null);//object
+*/
+
+//let const var
+
+let age = 30;
+age = 31;
+
+const birthYear = 1991;
+//birthYear = 1990;
+// Uncaught TypeError: Assignment to constant variable. at script.js:82:11
+
+//const job;
+//Uncaught SyntaxError: Missing initializer in const declaration (at script.js:85:7)
+
+var job = "programmer";
+job = "teacher"; //works however should avoid using
+console.log(job);
