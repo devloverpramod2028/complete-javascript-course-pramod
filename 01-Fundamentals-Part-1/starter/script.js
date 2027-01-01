@@ -75,10 +75,10 @@ console.log(typeof null);//object
 
 //let const var
 
-let age = 30;
-age = 31;
+//let age = 30;
+//age = 31;
 
-const birthYear = 1991;
+//const birthYear = 1991;
 //birthYear = 1990;
 // Uncaught TypeError: Assignment to constant variable. at script.js:82:11
 
@@ -96,7 +96,7 @@ const birthYear = 1991;
 //const agePramod = 2030 - 1993;
 //const ageSandhya = 2030 - 1997;
 
-const currentYear = 2030;
+/*const currentYear = 2030;
 const agePramod = currentYear - 1993;
 const ageSandhya = currentYear - 1997;
 console.log(agePramod, ageSandhya);
@@ -106,10 +106,10 @@ console.log(agePramod * 2, agePramod / 2);
 const firstName = "Pramod";
 const lastName = "Ghimire";
 console.log(firstName + " " + lastName); //concatenation
-console.log(`${firstName} ${lastName}`); //Template literals
+console.log(`${firstName} ${lastName}`); //Template literals*/
 
 //Assignment operator =
-let x = 10 + 5; //15
+/*let x = 10 + 5; //15
 x += 10; //15 + 10 = 25
 x *= 4; //25 * 4 =100
 x++; //increase value of x by 1
@@ -124,3 +124,37 @@ console.log(agePramod < ageSandhya); //false
 
 console.log(agePramod >= 37); //true
 console.log(agePramod > 37); //false
+*/
+
+//operaator precedence
+
+const now = 2030;
+const agePramod = now - 1993;
+const ageSandhya = now - 1997;
+
+//assignment operator has lower priority than minus so first now - 1993 calculate and assign value to age
+
+console.log(2 + 5 * 7); //37 not 49
+
+let x, y;
+
+x = y = 25 - 10 - 5;
+console.log(x);
+console.log(y); //both logs 10
+
+// taking decision using if else if and else
+
+/*if (true) {
+        run this line
+    } else if(true) {
+        //if first conditions false than run this
+    } else {
+        //if both conditions are false run this
+    }*/
+
+const age = 19;
+const isOldEnough = age >= 18; //include 18
+
+if (isOldEnough) {
+  console.log("You can apply for driving license!");
+}
